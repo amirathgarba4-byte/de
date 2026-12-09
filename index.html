@@ -309,7 +309,7 @@ function synth(){ac=new(window.AudioContext||window.webkitAudioContext)();master
 let tried=false;
 function startSynth(){if(!ac)synth();ac.resume()}
 function play(){on=true;if(custom){aud.play();return}
- if(!tried){tried=true;aud.src='musique.mp3';aud.volume=+$('#vol').value;aud.play().then(()=>{custom=true}).catch(()=>{aud.removeAttribute('src');startSynth()});return}
+ if(!tried){tried=true;aud.src='Asake-Gratitude-(CeeNaija.com).mp3';aud.volume=+$('#vol').value;aud.play().then(()=>{custom=true}).catch(()=>{aud.removeAttribute('src');startSynth()});return}
  startSynth()}
 function pause(){on=false;if(custom)aud.pause();else if(ac)ac.suspend()}
 $('#go').onclick=()=>{try{play()}catch(e){}$('#enter').classList.add('go')};
